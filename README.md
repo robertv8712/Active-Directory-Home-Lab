@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project demonstrates the deployment and administration of an Active Directory Domain Services (AD DS) environment using Windows Server 2022 and a Windows 11 client virtual machine. The lab simulates common IT support and system administration tasks, including creating users and groups, managing Organizational Units (OUs), configuring Group Policy Objects (GPOs), managing shared folders and permissions, and performing Active Directory administration with PowerShell. 
+This project demonstrates the deployment and administration of an Active Directory Domain Services (AD DS) environment using Windows Server 2022 (Desktop Experience) and a Windows 11 client virtual machine. The lab simulates common IT support and system administration tasks, including creating users and groups, managing Organizational Units (OUs), configuring Group Policy Objects (GPOs), managing shared folders and permissions, and performing Active Directory administration with PowerShell. 
 
 The goal of this project was to gain hands-on experience with Windows Server and Active Directory administration while building practical skills commonly used in enterprise environments. 
 
@@ -19,7 +19,6 @@ The goal of this project was to gain hands-on experience with Windows Server and
 - [Lab Walkthrough](#lab-walkthrough)
 - [Project Structure](#project-structure)
 - [Group Policies Configured](#group-policies-configured)
-- [PowerShell Commands Used](#powershell-commands-used)
 - [Learning Outcomes](#learning-outcomes)
 - [Future Improvements](#future-improvements)
 - [License](#license)
@@ -68,7 +67,7 @@ The goal of this project was to gain hands-on experience with Windows Server and
 | Component | Details |
 | ----------|---------|
 | Host Operating System | Windows 11|
-| Guest Operating System | Windows Server 2022 Standard Evaluation |
+| Guest Operating System | Windows Server 2022 Standard Evaluation (Desktop Experience) |
 | Server Name | DC01 |
 | Domain | homelab.local |
 | Memory | 4096 MB |
@@ -350,17 +349,6 @@ Active-Directory-Home-Lab/
 - Map CompanyShare Network Drive (T:)
 - Account Lockout Policy
 - Password Policy
-
----
-
-## PowerShell Commands Used
-
-```powershell
-Get-ADUser -Filter *
-Get-ADGroup -Filter *
-Get-ADOrganizationalUnit -Filter *
-Add-ADGroupMember -Identity “IT” -Members “ajohnson”
-```
 
 ---
 
