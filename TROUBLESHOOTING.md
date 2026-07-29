@@ -18,9 +18,9 @@ The Windows 11 setup process requires an internet connection unless a local acco
 
 ### Resolution
 
-- Disabled the virtual machine’s network adapter in VirtualBox.
-- Used the `start ms-cxh:localonly` command to create a local administrator account.
-- Re-enabled the network adapter after Windows installation was complete. 
+1. Disabled the virtual machine’s network adapter in VirtualBox.
+2. Used the `start ms-cxh:localonly` command to create a local administrator account.
+3. Re-enabled the network adapter after Windows installation was complete. 
 
 ### Result 
 
@@ -40,9 +40,9 @@ The Domain Controller was powered off, preventing communication between the clie
 
 ### Resolution
 
-- Powered on DC01.
-- Verified both virtual machines were connected to the same Internal Network.
-- Tested connectivity using `ping`.
+1. Powered on DC01.
+2. Verified both virtual machines were connected to the same Internal Network.
+3. Tested connectivity using `ping`.
 
 ### Result
 
@@ -62,9 +62,9 @@ The preferred DNS server needed to be verified after joining the domain.
 
 ### Resolution
 
-- Verified the preferred DNS server pointed to DC01.
-- Tested DNS using `nslookup homelab.local`.
-- Verified connectivity with `ping homelab.local`.
+1. Verified the preferred DNS server pointed to DC01.
+2. Tested DNS using `nslookup homelab.local`.
+3. Verified connectivity with `ping homelab.local`.
 
 ### Result
 
@@ -84,9 +84,9 @@ Users had not yet been added to the appropriate Active Directory security groups
 
 ### Resolution
 
-- Added users to the correct security groups.
-- Verified group memberships.
-- Signed out and signed back in.
+1. Added users to the correct security groups.
+2. Verified group memberships.
+3. Signed out and signed back in.
 
 ### Result
 
@@ -106,10 +106,10 @@ The Group Policy Object was linked to the wrong Organizational Unit.
 
 ### Resolution
 
-- Created a new Drive Mapping GPO. 
-- Linked it to the Company Organizational Unit. 
-- Ran `gpupdate /force`.
-- Signed out and signed back in.
+1. Created a new Drive Mapping GPO. 
+2. Linked it to the Company Organizational Unit. 
+3. Ran `gpupdate /force`.
+4. Signed out and signed back in.
 
 ### Result 
 
